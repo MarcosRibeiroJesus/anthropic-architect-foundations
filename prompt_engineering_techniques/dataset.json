@@ -1,0 +1,18 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Marathon training with high carbohydrate intake and proper pre/post-workout nutrition timing",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day with 3+ meals and snacks appropriately timed around training",
+      "Includes high carbohydrate content suitable for endurance athlete (55-65% of calories)",
+      "Provides hydration recommendations with specific timing",
+      "Respects vegetarian diet and nut-free restrictions throughout"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions, including hydration recommendations"
+  }
+]

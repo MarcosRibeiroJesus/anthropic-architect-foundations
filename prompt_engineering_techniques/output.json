@@ -1,0 +1,23 @@
+[
+  {
+    "output": "# One-Day Meal Plan for Marathon Training Athlete\n\nHere is a one-day meal plan for an athlete aiming to maximize carbohydrate intake for marathon training while maintaining vegetarian nutrition:\n\n* **Calorie Target:** Approximately 3,100 calories\n* **Macronutrient Breakdown:** Protein (110g), Fat (75g), Carbs (430g)\n\n## Meal Plan:\n\n* **Breakfast (7:00 AM) - Pre-Training Fuel:** Oatmeal (100g dry weight) with banana (150g), ground flaxseed (20g), and low-fat yogurt (200g). Whole grain toast (60g) with honey (20g).\n  * Protein: 18g, Fat: 12g, Carbs: 95g\n\n* **Mid-Morning Snack (10:00 AM) - During Long Run (if applicable):** Sports drink with electrolytes (500mL) and dried fruit mix (60g - raisins, dates, dried apricots).\n  * Protein: 3g, Fat: 1g, Carbs: 55g\n\n* **Post-Workout Snack (12:00 PM) - Recovery Window:** Chocolate milk (400mL, low-fat) with rice cakes (40g) and jam (25g).\n  * Protein: 16g, Fat: 8g, Carbs: 65g\n\n* **Lunch (1:30 PM):** Lentil and vegetable soup (400mL), chickpea salad with mixed greens (150g), cucumber (60g), tomato (80g), olive oil dressing (15mL). Whole wheat pita bread (80g).\n  * Protein: 20g, Fat: 12g, Carbs: 85g\n\n* **Afternoon Snack (4:00 PM):** Smoothie bowl with blended banana (120g), berries (100g), low-fat yogurt (150g), and granola (40g).\n  * Protein: 12g, Fat: 8g, Carbs: 65g\n\n* **Dinner (7:00 PM):** Baked tofu (150g) with roasted sweet potato (250g) and steamed broccoli (200g). Brown rice (90g cooked). Light vegetable oil (10mL).\n  * Protein: 28g, Fat: 18g, Carbs: 95g\n\n* **Evening Snack (9:00 PM):** Whole grain cereal (50g) with low-fat milk (250mL) and sliced strawberries (100g).\n  * Protein: 13g, Fat: 3g, Carbs: 65g\n\n---\n\n**Key Features of This Plan:**\n- **High carbohydrate intake** (430g) supports endurance training and glycogen replenishment\n- **Strategic timing** with post-workout recovery nutrition within 30-60 minutes of training\n- **Complete proteins** from legumes, tofu, yogurt, and dairy to support muscle repair\n- **Vegetarian-friendly** with no nuts, using seeds and legumes as protein sources\n- **Budget-conscious** relying on affordable staples like oats, lentils, beans, and seasonal produce",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "68 kg",
+        "goal": "Marathon training with high carbohydrate intake and proper pre/post-workout nutrition timing",
+        "restrictions": "Vegetarian, no nuts"
+      },
+      "solution_criteria": [
+        "Meal plan covers full day with 3+ meals and snacks appropriately timed around training",
+        "Includes high carbohydrate content suitable for endurance athlete (55-65% of calories)",
+        "Provides hydration recommendations with specific timing",
+        "Respects vegetarian diet and nut-free restrictions throughout"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions, including hydration recommendations"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully meets all three mandatory requirements with clearly stated daily calories (3,100), detailed macronutrient breakdown, and specific meals with exact portions and times. The carbohydrate percentage (55.5%) falls squarely within the required 55-65% range for endurance athletes. All dietary restrictions are properly observed. However, there is a notable gap in secondary criteria: the task explicitly requires 'hydration recommendations with specific timing,' which the solution largely omits. The sports drink mention is insufficient\u2014there are no daily water intake targets or strategic hydration timing around workouts. This represents a material deficiency in a secondary criterion, though not severe enough to trigger automatic failure since mandatory requirements are met."
+  }
+]
