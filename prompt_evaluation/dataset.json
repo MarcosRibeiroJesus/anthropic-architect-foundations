@@ -1,0 +1,17 @@
+[
+  {
+    "task": "Parse an AWS S3 bucket name from a full S3 URI (e.g., 's3://my-bucket-name/path/to/object') and extract just the bucket name",
+    "format": "regex",
+    "solution_criteria": "Should correctly extract the bucket name from various S3 URI formats, handling URIs with and without trailing paths"
+  },
+  {
+    "task": "Create a JSON policy document that allows an IAM user to perform GetObject and PutObject operations only on objects in an S3 bucket named 'secure-data'",
+    "format": "json",
+    "solution_criteria": "Valid IAM policy JSON with correct Action, Resource, and Effect fields that grants only the specified S3 permissions"
+  },
+  {
+    "task": "Write a Python function that takes an AWS region code (e.g., 'us-east-1') and returns the corresponding region name (e.g., 'N. Virginia'). Support at least 5 major AWS regions",
+    "format": "python",
+    "solution_criteria": "Function should accept a region code parameter and return the correct region name, handling both common and less common regions gracefully"
+  }
+]
