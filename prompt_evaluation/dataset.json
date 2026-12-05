@@ -1,17 +1,17 @@
 [
   {
-    "task": "Parse an AWS S3 bucket name from a full S3 URI (e.g., 's3://my-bucket-name/path/to/object') and extract just the bucket name",
+    "task": "Parse an AWS S3 bucket name from an S3 URI string (e.g., 's3://my-bucket/path/to/file.txt') and extract only the bucket name",
     "format": "regex",
-    "solution_criteria": "Should correctly extract the bucket name from various S3 URI formats, handling URIs with and without trailing paths"
+    "solution_criteria": "Should correctly extract bucket names from S3 URIs, handle various bucket naming conventions (lowercase, hyphens, numbers), and return only the bucket name without the s3:// prefix or path"
   },
   {
-    "task": "Create a JSON policy document that allows an IAM user to perform GetObject and PutObject operations only on objects in an S3 bucket named 'secure-data'",
+    "task": "Create a JSON policy document for an AWS IAM role that allows EC2 instances to read from a specific S3 bucket named 'company-data'",
     "format": "json",
-    "solution_criteria": "Valid IAM policy JSON with correct Action, Resource, and Effect fields that grants only the specified S3 permissions"
+    "solution_criteria": "Should be valid JSON with proper structure including Version, Statement array, Effect set to Allow, Action containing s3:GetObject, and Resource ARN pointing to the specified bucket"
   },
   {
-    "task": "Write a Python function that takes an AWS region code (e.g., 'us-east-1') and returns the corresponding region name (e.g., 'N. Virginia'). Support at least 5 major AWS regions",
+    "task": "Write a Python function that takes an AWS DynamoDB table item (as a dictionary) and returns the item with all empty string values removed",
     "format": "python",
-    "solution_criteria": "Function should accept a region code parameter and return the correct region name, handling both common and less common regions gracefully"
+    "solution_criteria": "Function should iterate through dictionary items, filter out empty strings while preserving other values (including None, 0, False), and return a cleaned dictionary without modifying the original"
   }
 ]
