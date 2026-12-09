@@ -33,11 +33,15 @@ pip install uv
 
 ```bash
 uv venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-uv venv
-source .venv\Scripts\activate
+source .venv/bin/activate      # macOS / Linux / Git Bash
 ```
+
+```powershell
+uv venv
+.\.venv\Scripts\Activate.ps1   # Windows PowerShell
+```
+
+If PowerShell refuses to run `Activate.ps1`, run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or skip activation and prefix commands with `uv run`.
 
 3. Install dependencies:
 
@@ -109,6 +113,42 @@ To fully implement the MCP features:
 1. Complete the TODOs in `mcp_server.py`
 2. Implement the missing functionality in `mcp_client.py`
 
+### Testing the MCP Server with the Inspector
+
+Run the MCP Inspector from the project's virtual environment, not from a global Python install:
+
+```powershell
+uv run mcp dev mcp_server.py
+```
+
+Or, with the virtual environment activated:
+
+```powershell
+mcp dev mcp_server.py
+```
+
+The Inspector UI is launched with `npx`, so Node.js must be installed.
+
 ### Linting and Typing Check
 
 There are no lint or type checks implemented.
+
+## Troubleshooting
+
+### `No module named 'mcp.server.fastmcp'` when running `mcp dev`
+
+```
+ModuleNotFoundError: No module named 'mcp.server.fastmcp'. This is mcp 2.x, where FastMCP was
+renamed to MCPServer ...
+```
+
+This project is written for **mcp 1.x** (`pyproject.toml` pins `mcp[cli]>=1.8.0,<2`). The error means `mcp` ran from a global Python install that has mcp 2.x, not from the project's `.venv`.
+
+Check which `mcp` is being used:
+
+```powershell
+Get-Command mcp | Select-Object Source        # PowerShell
+.\.venv\Scripts\python.exe -m pip show mcp    # should show Version: 1.x
+```
+
+Fix: use `uv run mcp dev mcp_server.py`, or activate `.venv` first. Don't downgrade the global install with `pip install "mcp<2"`, since other projects may depend on mcp 2.x.
