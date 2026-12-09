@@ -112,7 +112,9 @@ async def main():
         command="uv",
         args=["run", "mcp_server.py"],
     ) as _client:
-        pass
+        result = await _client.list_tools()
+        print("Tools:", result)
+        #pass
 
 
 if __name__ == "__main__":

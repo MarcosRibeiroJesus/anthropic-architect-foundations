@@ -82,13 +82,49 @@ python main.py
 
 Simply type your message and press Enter to chat with the model.
 
-### Document Retrieval
+### Accessing Resources (Document Retrieval)
 
-Use the @ symbol followed by a document ID to include document content in your query:
+The MCP server exposes the documents as two **resources**:
+
+| Resource URI | MIME type | Returns |
+| --- | --- | --- |
+| `docs://documents` | `application/json` | List of all document IDs |
+| `docs://documents/{doc_id}` | `text/plain` | Contents of one document |
+
+The CLI uses them like this:
+
+1. At startup, it reads `docs://documents` to load the document IDs for `@` autocompletion.
+2. When you send a message, every word that starts with `@` and exactly matches a document ID is fetched from `docs://documents/{doc_id}`.
+3. The fetched content goes into the prompt inside `<document id="...">` tags, so Claude answers without calling a tool.
+
+Start the chat (use `--active` if your shell already has a different virtual environment activated):
+
+```powershell
+uv run main.py
+uv run --active main.py
+```
+
+Type `@` and press **Tab** to pick a document from the list, then finish your question:
 
 ```
-> Tell me about @deposition.md
+> What's in the @report.pdf document?
+
+Response:
+The report.pdf document contains details about the state of a 20m condenser tower.
 ```
+
+You can also ask without `@`. Claude then reads the document with the `read_doc_contents` **tool** instead of the resource:
+
+```
+> What is the contents of the report.pdf document?
+I'll read the contents of the report.pdf document for you.
+```
+
+#### Tips
+
+- **Use the full ID.** A mention must match the document ID exactly. A partial mention such as `@repo` is not fetched, and Claude will ask which document you mean. Use Tab completion to avoid typos.
+- **"Window too small..."** means the terminal is too narrow or short to show the completion menu. Your input can then be split across two prompts, for example `What's in the @report.pdf` and then `document?`. Make the terminal window bigger and type the question again.
+- **Multiple documents:** mention several in one message, for example `Compare @report.pdf and @financials.docx`.
 
 ### Commands
 
