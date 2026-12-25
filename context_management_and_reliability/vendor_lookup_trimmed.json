@@ -1,0 +1,15 @@
+{
+  "tool": "vendor_lookup",
+  "invoice_id": "INV-2026-012",
+  "trimmed_fields": [
+    "vendor_id",
+    "legal_name",
+    "tax_id"
+  ],
+  "dropped_field_count": 36,
+  "tool_result": {
+    "vendor_id": "VND-884",
+    "legal_name": "Acme Supplies Ltda.",
+    "tax_id": "12.345.678/0001-90"
+  }
+}
