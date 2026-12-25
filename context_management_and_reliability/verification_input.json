@@ -1,0 +1,14 @@
+{
+  "request_id": "PR-819-AUDIT",
+  "subagent": "compliance_verifier",
+  "available_tools": ["emit_report"],
+  "provided_artifacts": {
+    "pr_summary": "Updates authentication token rotation TTL from 60m to 15m.",
+    "policy_excerpt": "SEC-AUTH-02: Token TTL changes require updated audit logging and rollback runbook."
+  },
+  "missing_artifacts": [
+    "git_diff",
+    "audit_log_config",
+    "rollback_runbook_md"
+  ]
+}
