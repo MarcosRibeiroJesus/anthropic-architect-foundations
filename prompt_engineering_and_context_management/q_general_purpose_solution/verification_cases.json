@@ -1,0 +1,32 @@
+{
+  "description": "Exemplos usados apenas para verificação de comportamento (não são a especificação completa).",
+  "verification_cases": [
+    {
+      "name": "basic_range",
+      "input": [1, 2, 3, 4],
+      "expected_sum": 10
+    },
+    {
+      "name": "with_negatives",
+      "input": [-5, 5, 10],
+      "expected_sum": 10
+    }
+  ],
+  "unseen_edge_cases": [
+    {
+      "name": "empty_list",
+      "input": [],
+      "expected_sum": 0
+    },
+    {
+      "name": "large_unseen_values",
+      "input": [100, 250, -50],
+      "expected_sum": 300
+    },
+    {
+      "name": "floats_and_zero",
+      "input": [0.5, 1.5, 0],
+      "expected_sum": 2.0
+    }
+  ]
+}
