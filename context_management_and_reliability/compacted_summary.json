@@ -1,0 +1,17 @@
+{
+  "session_id": "SES-7741",
+  "customer_id": "CUST-309",
+  "compaction_instruction": "Summarize earlier turns for compaction, but preserve provenance for every retained fact: each item must explicitly include order_id, originating lookup_order result reference, and the verified claim. Never merge two orders into an unattributed summary.",
+  "retained_facts": [
+    {
+      "order_id": "ORD-1001",
+      "origin_tool": "lookup_order",
+      "fact": "Item arrived damaged; eligible for return; $62.40 refund agreed."
+    },
+    {
+      "order_id": "ORD-1002",
+      "origin_tool": "lookup_order",
+      "fact": "Delivered intact; no refund requested."
+    }
+  ]
+}
