@@ -1,0 +1,19 @@
+{
+  "ticket_id": "SUP-9042",
+  "origin_subagent": "billing_dispute_agent",
+  "requires_human_review": true,
+  "report_findings": [
+    {
+      "claim": "Eligible for full refund under policy",
+      "source_type": "policy_clause",
+      "source_id": "REFUND-POL-4.2",
+      "tool_ref": "lookup_policy:v3"
+    },
+    {
+      "claim": "Duplicate charge of $62.40 detected",
+      "source_type": "order_record",
+      "source_id": "ORD-48213",
+      "tool_ref": "lookup_order:tx_991"
+    }
+  ]
+}
