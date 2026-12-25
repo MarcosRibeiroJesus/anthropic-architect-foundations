@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "report_id": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": { "type": "string" },
+          "amount": { "type": "number" }
+        },
+        "required": ["item", "amount"],
+        "additionalProperties": false
+      }
+    },
+    "stated_total": { "type": "number" },
+    "calculated_total": { "type": "number" },
+    "conflict_detected": { "type": "boolean" }
+  },
+  "required": [
+    "report_id",
+    "entries",
+    "stated_total",
+    "calculated_total",
+    "conflict_detected"
+  ],
+  "additionalProperties": false
+}

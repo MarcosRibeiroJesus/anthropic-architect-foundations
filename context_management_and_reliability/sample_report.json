@@ -1,0 +1,8 @@
+{
+  "report_id": "FIN-2026-08",
+  "stated_total": 150.0,
+  "entries": [
+    { "item": "cloud_hosting", "amount": 80.0 },
+    { "item": "observability", "amount": 45.0 }
+  ]
+}

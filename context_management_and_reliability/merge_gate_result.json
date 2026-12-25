@@ -1,0 +1,8 @@
+{
+  "report_id": "FIN-2026-08",
+  "stated_total": 150.0,
+  "calculated_total": 125.0,
+  "conflict_detected": true,
+  "delta": 25.0,
+  "merge_action": "ROUTE_TO_HUMAN_REVIEW"
+}
