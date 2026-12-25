@@ -1,0 +1,19 @@
+{
+  "session_id": "sess_q18_demo",
+  "is_error": false,
+  "structured_output": {
+    "scanned_at": "2026-12-24T22:10:00-03:00",
+    "modules": [
+      {
+        "name": "billing-core",
+        "risk_level": "high",
+        "owner": "payments-team"
+      },
+      {
+        "name": "legacy-notifier",
+        "risk_level": "medium",
+        "owner": null
+      }
+    ]
+  }
+}

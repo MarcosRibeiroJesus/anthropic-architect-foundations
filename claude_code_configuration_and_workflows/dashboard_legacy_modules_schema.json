@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "scanned_at": { "type": "string" },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "risk_level": { "type": "string", "enum": ["low", "medium", "high"] },
+          "owner": { "type": ["string", "null"] }
+        },
+        "required": ["name", "risk_level", "owner"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["scanned_at", "modules"],
+  "additionalProperties": false
+}
