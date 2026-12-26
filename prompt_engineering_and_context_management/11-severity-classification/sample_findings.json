@@ -1,0 +1,7 @@
+[
+  {"finding": "Active production API credentials are publicly exposed.", "evidence": "The incident report confirms the credentials are active and accessible without authentication."},
+  {"finding": "Invoice line items sum to 1,250.00 but the reported total is 1,050.00.", "evidence": "Recalculation confirms a 200.00 discrepancy."},
+  {"finding": "The report omits a required department metadata field.", "evidence": "The template requires department; the field is blank. No calculation or decision depends on it."},
+  {"finding": "A human-readable report displays 26 Dec 2026 instead of 2026-12-26.", "evidence": "Both represent the same date; no machine parser consumes this display field."},
+  {"finding": "A payment may have been processed twice.", "evidence": "Two similar transaction references appear, but settlement status is unknown."}
+]

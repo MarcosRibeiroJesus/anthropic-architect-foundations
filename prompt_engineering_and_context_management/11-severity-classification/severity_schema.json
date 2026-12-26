@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Finding Severity Classification",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "severity": {"type": "string", "enum": ["critical", "high", "medium", "low"]},
+    "finding": {"type": "string", "minLength": 1},
+    "evidence": {"type": "string", "minLength": 1},
+    "rationale": {"type": "string", "minLength": 1},
+    "needs_review": {"type": "boolean"}
+  },
+  "required": ["severity", "finding", "evidence", "rationale", "needs_review"]
+}
