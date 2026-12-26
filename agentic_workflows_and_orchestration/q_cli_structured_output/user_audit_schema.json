@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "service": { "type": "string" },
+    "status": { "type": "string", "enum": ["ok", "degraded", "critical"] },
+    "owner_email": { "type": "string", "format": "email" },
+    "open_issues": { "type": "integer", "minimum": 0 }
+  },
+  "required": ["service", "status", "owner_email", "open_issues"],
+  "additionalProperties": false
+}
