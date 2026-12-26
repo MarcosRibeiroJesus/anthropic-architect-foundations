@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Invoice Extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "invoice_date": {"type": ["string", "null"], "format": "date"},
+    "email": {"type": ["string", "null"], "format": "email"},
+    "total": {"type": ["number", "null"], "minimum": 0}
+  },
+  "required": ["invoice_date", "email", "total"]
+}
